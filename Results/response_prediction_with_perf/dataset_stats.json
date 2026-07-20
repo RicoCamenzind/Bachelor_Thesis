@@ -1,0 +1,31 @@
+{
+  "n_rows": 1810116,
+  "n_users": 139103,
+  "n_surveys": 192,
+  "date_range": [
+    "2018-08-23",
+    "2026-01-14"
+  ],
+  "response_rate": 0.21078207142525673,
+  "feature_cols": [
+    "pit_prior_invitations",
+    "pit_prior_completions",
+    "pit_response_rate",
+    "pit_completion_rate",
+    "pit_days_since_last",
+    "pit_avg_delay_hours",
+    "pit_panel_age_days",
+    "pit_participations_90d",
+    "pit_performance_score",
+    "gebjahr",
+    "gender",
+    "edu",
+    "lang",
+    "launchdate_year",
+    "launchdate_month",
+    "launchdate_weekday",
+    "cat1_enc",
+    "cat2_enc",
+    "cat3_enc"
+  ]
+}

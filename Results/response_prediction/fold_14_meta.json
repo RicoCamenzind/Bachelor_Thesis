@@ -1,0 +1,30 @@
+{
+  "fill_values": {
+    "pit_completion_rate": 1.0,
+    "pit_avg_delay_hours": 35.50611111111112,
+    "pit_panel_age_days": 786.0,
+    "gebjahr": 1968.0
+  },
+  "feature_cols": [
+    "pit_prior_invitations",
+    "pit_prior_completions",
+    "pit_response_rate",
+    "pit_completion_rate",
+    "pit_days_since_last",
+    "pit_avg_delay_hours",
+    "pit_panel_age_days",
+    "pit_participations_90d",
+    "gebjahr",
+    "gender",
+    "edu",
+    "lang",
+    "launchdate_year",
+    "launchdate_month",
+    "launchdate_weekday",
+    "cat1_enc",
+    "cat2_enc",
+    "cat3_enc",
+    "pre_window_invitations",
+    "pre_window_completions"
+  ]
+}

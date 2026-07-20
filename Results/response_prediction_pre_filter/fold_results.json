@@ -1,0 +1,2829 @@
+{
+  "folds": [
+    {
+      "fold": 2,
+      "train_start": "2019-02-23",
+      "train_end": "2019-08-23",
+      "test_start": "2019-08-23",
+      "test_end": "2019-11-23",
+      "n_train": 1021,
+      "n_test": 14302,
+      "train_y_mean": 0.30754162585700295,
+      "test_y_mean": 0.20074115508320514,
+      "metrics": {
+        "auc_roc": 0.8541785292951962,
+        "auc_roc_ci_low": 0.8475592259407152,
+        "auc_roc_ci_high": 0.8611753188458976,
+        "auc_pr": 0.6218431275158052,
+        "brier": 0.18082031781541297,
+        "precision": 0.32182615540312604,
+        "recall": 0.9968652037617555,
+        "f1": 0.4865691941516491,
+        "lift_top10": 3.605519871977552,
+        "ndcg_top10": 0.7468914418364758,
+        "ndcg_top20": 0.5916067970676058
+      },
+      "permutation_test": {
+        "observed_auc": 0.8541785292951962,
+        "null_mean": 0.4998372714898571,
+        "null_std": 0.006101282350793545,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "edu",
+          "importance": 0.22532644337922764
+        },
+        {
+          "feature": "lang",
+          "importance": 0.19297650530649005
+        },
+        {
+          "feature": "gender",
+          "importance": 0.18053570471229535
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.08432050932955114
+        },
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.06512643209638533
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.05124659848771025
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.04669289817036131
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.03801503217869548
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.036543125341630414
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.02221780778526331
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.015835064027862722
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.011725605388520188
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.011405328992238348
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.005946593334310537
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.005156599506277586
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.004429593742904156
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.002287757410607816
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.00021240080966822752
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "train_start": "2019-05-23",
+      "train_end": "2019-11-23",
+      "test_start": "2019-11-23",
+      "test_end": "2020-02-23",
+      "n_train": 14302,
+      "n_test": 8238,
+      "train_y_mean": 0.20074115508320514,
+      "test_y_mean": 0.26802621995630005,
+      "metrics": {
+        "auc_roc": 0.8530765556276588,
+        "auc_roc_ci_low": 0.845016622452202,
+        "auc_roc_ci_high": 0.8612857659979342,
+        "auc_pr": 0.6654371894343101,
+        "brier": 0.1471070131944035,
+        "precision": 0.545361875637105,
+        "recall": 0.7269021739130435,
+        "f1": 0.623179965055329,
+        "lift_top10": 2.924035210523536,
+        "ndcg_top10": 0.800205546167941,
+        "ndcg_top20": 0.695800751120308
+      },
+      "permutation_test": {
+        "observed_auc": 0.8530765556276588,
+        "null_mean": 0.49976068603990914,
+        "null_std": 0.007466891277822058,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "edu",
+          "importance": 0.16724140806018117
+        },
+        {
+          "feature": "gender",
+          "importance": 0.1427735332561984
+        },
+        {
+          "feature": "lang",
+          "importance": 0.11882045640631368
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.10751561530588709
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.08936913511274312
+        },
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.07394900828340349
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.05869062306302534
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.057741635242709935
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.05380157726274682
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.040836053864833174
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.024671920308036964
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.01948877340582653
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.017587466521669523
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.012249088068482735
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.00852282062388037
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.002920392153363797
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.0019587722108819917
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.0018617208498156205
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 4,
+      "train_start": "2019-08-23",
+      "train_end": "2020-02-23",
+      "test_start": "2020-02-23",
+      "test_end": "2020-05-23",
+      "n_train": 22540,
+      "n_test": 44302,
+      "train_y_mean": 0.22533274179236912,
+      "test_y_mean": 0.26646652521330866,
+      "metrics": {
+        "auc_roc": 0.8482277717695557,
+        "auc_roc_ci_low": 0.8443564960935221,
+        "auc_roc_ci_high": 0.8516739048233305,
+        "auc_pr": 0.6609537754583986,
+        "brier": 0.1690030795311413,
+        "precision": 0.469619739275565,
+        "recall": 0.8819144430326133,
+        "f1": 0.6128804379819862,
+        "lift_top10": 2.8167302946775243,
+        "ndcg_top10": 0.7705058478456452,
+        "ndcg_top20": 0.668863367476438
+      },
+      "permutation_test": {
+        "observed_auc": 0.8482277717695557,
+        "null_mean": 0.4999287853789051,
+        "null_std": 0.0030155482678624365,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "edu",
+          "importance": 0.1578388761677545
+        },
+        {
+          "feature": "gender",
+          "importance": 0.15037538640127787
+        },
+        {
+          "feature": "lang",
+          "importance": 0.13360609767026455
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.0985605980959702
+        },
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.09491953318689442
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.07708767378149572
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.056268940345019704
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.054412671211811175
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.05368821855033631
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.04389712902963767
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.020321154917592996
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.018981858452792554
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.014262276364944159
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.008207323387209376
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.007570857462232039
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.004625655138586159
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.0032132786289196637
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.0016369454649079473
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.0005255257423529756
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 5,
+      "train_start": "2019-11-23",
+      "train_end": "2020-05-23",
+      "test_start": "2020-05-23",
+      "test_end": "2020-08-23",
+      "n_train": 52540,
+      "n_test": 28592,
+      "train_y_mean": 0.26671107727445753,
+      "test_y_mean": 0.2418158925573587,
+      "metrics": {
+        "auc_roc": 0.8479799987846415,
+        "auc_roc_ci_low": 0.842945249183846,
+        "auc_roc_ci_high": 0.852279253885232,
+        "auc_pr": 0.6064195058503405,
+        "brier": 0.19856831895300303,
+        "precision": 0.41980914774596906,
+        "recall": 0.9226207694532832,
+        "f1": 0.5770500701071961,
+        "lift_top10": 2.807543797717483,
+        "ndcg_top10": 0.6966454149448111,
+        "ndcg_top20": 0.6198776873354276
+      },
+      "permutation_test": {
+        "observed_auc": 0.8479799987846415,
+        "null_mean": 0.5000818989920397,
+        "null_std": 0.0039763201641025364,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "edu",
+          "importance": 0.16487956705975212
+        },
+        {
+          "feature": "gender",
+          "importance": 0.1458952571702935
+        },
+        {
+          "feature": "lang",
+          "importance": 0.12712083746954625
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.10865892236965764
+        },
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.09062660818392923
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.08937675452945693
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.0705945093346512
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.055015174209864175
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.045024304496295596
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.04138011163829815
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.016953587384682754
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.015027908995104509
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.01145758509186264
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.0070996040198725435
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.004808135034038239
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.0033873277092987117
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.002149819786365106
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0005439855170305942
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.0
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 6,
+      "train_start": "2020-02-23",
+      "train_end": "2020-08-23",
+      "test_start": "2020-08-23",
+      "test_end": "2020-11-23",
+      "n_train": 72894,
+      "n_test": 19236,
+      "train_y_mean": 0.25679754163579993,
+      "test_y_mean": 0.36374506134331464,
+      "metrics": {
+        "auc_roc": 0.8452433181855874,
+        "auc_roc_ci_low": 0.8401610469715997,
+        "auc_roc_ci_high": 0.8508720120637645,
+        "auc_pr": 0.7349792835724447,
+        "brier": 0.15750769188639072,
+        "precision": 0.647087980173482,
+        "recall": 0.7463198513648707,
+        "f1": 0.6931705050773213,
+        "lift_top10": 2.294555924012007,
+        "ndcg_top10": 0.8469275058628255,
+        "ndcg_top20": 0.779708711230369
+      },
+      "permutation_test": {
+        "observed_auc": 0.8452433181855874,
+        "null_mean": 0.4998844110620728,
+        "null_std": 0.004319439551016441,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "gender",
+          "importance": 0.14721539444674145
+        },
+        {
+          "feature": "edu",
+          "importance": 0.12742794451785475
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.1155873081130037
+        },
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.11224386909737351
+        },
+        {
+          "feature": "lang",
+          "importance": 0.10875784555569197
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.0732612025608264
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.07244975520709611
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.0611688909921374
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.05487910163416528
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.03256721537339089
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.025482263543677865
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.02525600091562869
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.016423116215659984
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.013715141044516854
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.005917258591252636
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.004929139377251084
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.002012047314717246
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.0007065054990142204
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 7,
+      "train_start": "2020-05-23",
+      "train_end": "2020-11-23",
+      "test_start": "2020-11-23",
+      "test_end": "2021-02-23",
+      "n_train": 47828,
+      "n_test": 29573,
+      "train_y_mean": 0.29085472944718577,
+      "test_y_mean": 0.25323775065093157,
+      "metrics": {
+        "auc_roc": 0.8226226334638143,
+        "auc_roc_ci_low": 0.8173956170860296,
+        "auc_roc_ci_high": 0.8272151829350172,
+        "auc_pr": 0.585063658758332,
+        "brier": 0.15622022627493218,
+        "precision": 0.5188284518828452,
+        "recall": 0.6623047135799172,
+        "f1": 0.5818523080532583,
+        "lift_top10": 2.6294562201543443,
+        "ndcg_top10": 0.6843297351319312,
+        "ndcg_top20": 0.6083138991172433
+      },
+      "permutation_test": {
+        "observed_auc": 0.8226226334638143,
+        "null_mean": 0.5000024449310658,
+        "null_std": 0.0037761315172123514,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.17901318844471342
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.13228395898450845
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.09256132353582516
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.09223557981425203
+        },
+        {
+          "feature": "gender",
+          "importance": 0.08904738892846874
+        },
+        {
+          "feature": "edu",
+          "importance": 0.07146552636191353
+        },
+        {
+          "feature": "lang",
+          "importance": 0.05964388393364485
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.0571968440158159
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.0569719510215596
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.04550433766843994
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.04117540117320834
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.03807291455199557
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.014461474157922212
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.010852302089872033
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.006896709337060735
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.006092555567231441
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.003341828183248026
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.0031828322303200604
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 8,
+      "train_start": "2020-08-23",
+      "train_end": "2021-02-23",
+      "test_start": "2021-02-23",
+      "test_end": "2021-05-23",
+      "n_train": 48809,
+      "n_test": 31145,
+      "train_y_mean": 0.29678952652174806,
+      "test_y_mean": 0.2812650505699149,
+      "metrics": {
+        "auc_roc": 0.8325012035130341,
+        "auc_roc_ci_low": 0.8279757267740802,
+        "auc_roc_ci_high": 0.8367282499301733,
+        "auc_pr": 0.6443426002584931,
+        "brier": 0.16487582402779535,
+        "precision": 0.5408357467935457,
+        "recall": 0.7461187214611872,
+        "f1": 0.627104821300072,
+        "lift_top10": 2.6476853318200613,
+        "ndcg_top10": 0.7579751276342553,
+        "ndcg_top20": 0.6812654365377011
+      },
+      "permutation_test": {
+        "observed_auc": 0.8325012035130341,
+        "null_mean": 0.5001367659717908,
+        "null_std": 0.0035095399439260383,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.18071445770685424
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.13952566796984806
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.12372654696583929
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.09829292824791241
+        },
+        {
+          "feature": "edu",
+          "importance": 0.07454077160491218
+        },
+        {
+          "feature": "gender",
+          "importance": 0.0664856418597986
+        },
+        {
+          "feature": "lang",
+          "importance": 0.05086793920393046
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.04849542444372557
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.03898176396402444
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.03561821266988473
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.030899131431688442
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.026494204569232287
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.02360472935198752
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.020839925770816607
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.017687729243240115
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.007183073442662449
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.006027057190633364
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.004364822895080893
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.003171725462071442
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.002478246005856926
+        }
+      ]
+    },
+    {
+      "fold": 9,
+      "train_start": "2020-11-23",
+      "train_end": "2021-05-23",
+      "test_start": "2021-05-23",
+      "test_end": "2021-08-23",
+      "n_train": 60718,
+      "n_test": 27778,
+      "train_y_mean": 0.2676142165420468,
+      "test_y_mean": 0.2487940096479228,
+      "metrics": {
+        "auc_roc": 0.8302979248506487,
+        "auc_roc_ci_low": 0.8254061516133613,
+        "auc_roc_ci_high": 0.8358378239227147,
+        "auc_pr": 0.6047815330967691,
+        "brier": 0.16119495757209482,
+        "precision": 0.50702924576706,
+        "recall": 0.7149471856460715,
+        "f1": 0.593299711815562,
+        "lift_top10": 2.8151646894642295,
+        "ndcg_top10": 0.7160133214693105,
+        "ndcg_top20": 0.6345261583648089
+      },
+      "permutation_test": {
+        "observed_auc": 0.8302979248506487,
+        "null_mean": 0.5001855558049649,
+        "null_std": 0.004158581288151295,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.2109401547495702
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.1423989896035994
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.1357020766733294
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.1255583003261297
+        },
+        {
+          "feature": "edu",
+          "importance": 0.06483022963250588
+        },
+        {
+          "feature": "gender",
+          "importance": 0.05603510662478315
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.047221711145946914
+        },
+        {
+          "feature": "lang",
+          "importance": 0.045425776762392116
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.03671137919556914
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.028049286159045138
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.020720377601405413
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.01779646637362427
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.014376795888228251
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.012884352832102096
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.012658280437173255
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.0095340978965599
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.009381552271926625
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.006308393728789931
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.0034666720973190943
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 10,
+      "train_start": "2021-02-23",
+      "train_end": "2021-08-23",
+      "test_start": "2021-08-23",
+      "test_end": "2021-11-23",
+      "n_train": 58923,
+      "n_test": 60462,
+      "train_y_mean": 0.2659572662627497,
+      "test_y_mean": 0.187572359498528,
+      "metrics": {
+        "auc_roc": 0.8163716074089952,
+        "auc_roc_ci_low": 0.8125681383550784,
+        "auc_roc_ci_high": 0.820617702944614,
+        "auc_pr": 0.4761206116931977,
+        "brier": 0.16569735290019735,
+        "precision": 0.4046162264338656,
+        "recall": 0.7172207036416541,
+        "f1": 0.5173642030276047,
+        "lift_top10": 2.9575089933762677,
+        "ndcg_top10": 0.5657843543265874,
+        "ndcg_top20": 0.5210109211130892
+      },
+      "permutation_test": {
+        "observed_auc": 0.8163716074089952,
+        "null_mean": 0.49997482748302313,
+        "null_std": 0.0029631402898198747,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.22845460517180974
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.14668119103731656
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.14667808082895992
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.14243934614888962
+        },
+        {
+          "feature": "edu",
+          "importance": 0.05788875728707615
+        },
+        {
+          "feature": "gender",
+          "importance": 0.04868897374206987
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.04376364518290616
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.0422897068712051
+        },
+        {
+          "feature": "lang",
+          "importance": 0.040295327889269546
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.02003312784808915
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.018865524525349668
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.014035206149626217
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.011589725272001944
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.011045105171465992
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.009035353295407169
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.008183909525549054
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.005769665665174294
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.0042627483878339145
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 11,
+      "train_start": "2021-05-23",
+      "train_end": "2021-11-23",
+      "test_start": "2021-11-23",
+      "test_end": "2022-02-23",
+      "n_train": 88240,
+      "n_test": 64167,
+      "train_y_mean": 0.20684496826835902,
+      "test_y_mean": 0.22993127308429567,
+      "metrics": {
+        "auc_roc": 0.8167899174810307,
+        "auc_roc_ci_low": 0.8130785563730151,
+        "auc_roc_ci_high": 0.8200494353116702,
+        "auc_pr": 0.5672463279706645,
+        "brier": 0.1780249258613644,
+        "precision": 0.4455657129288852,
+        "recall": 0.7631150874339162,
+        "f1": 0.5626264897683831,
+        "lift_top10": 2.875466186607495,
+        "ndcg_top10": 0.6760520094675293,
+        "ndcg_top20": 0.5884436489323108
+      },
+      "permutation_test": {
+        "observed_auc": 0.8167899174810307,
+        "null_mean": 0.5000906130036576,
+        "null_std": 0.002600820918112907,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.2406190467410966
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.166440142697439
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.1610751233467346
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.12895399811863675
+        },
+        {
+          "feature": "lang",
+          "importance": 0.04626095469239194
+        },
+        {
+          "feature": "edu",
+          "importance": 0.03930079103789602
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.03796118496158497
+        },
+        {
+          "feature": "gender",
+          "importance": 0.03312257067596549
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.029358924835905967
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.025719792301166583
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.022709200680239527
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.014545926181069615
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.01424855671931297
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.011987298283634821
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.010190444458134482
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.008426640659037515
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.004517610781500761
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.0029969024375035534
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.001564890390748783
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 12,
+      "train_start": "2021-08-23",
+      "train_end": "2022-02-23",
+      "test_start": "2022-02-23",
+      "test_end": "2022-05-23",
+      "n_train": 124629,
+      "n_test": 19837,
+      "train_y_mean": 0.20938144412616647,
+      "test_y_mean": 0.16620456722286636,
+      "metrics": {
+        "auc_roc": 0.8340074374160821,
+        "auc_roc_ci_low": 0.8266117310174432,
+        "auc_roc_ci_high": 0.8412520982549292,
+        "auc_pr": 0.5018423877855327,
+        "brier": 0.16691054959643026,
+        "precision": 0.3795261510952168,
+        "recall": 0.7725204731574158,
+        "f1": 0.5089928057553957,
+        "lift_top10": 3.458909373900171,
+        "ndcg_top10": 0.5934931836817212,
+        "ndcg_top20": 0.5834194420505037
+      },
+      "permutation_test": {
+        "observed_auc": 0.8340074374160821,
+        "null_mean": 0.4997870936680189,
+        "null_std": 0.005661866012919264,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.25808638305306303
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.16363353968894645
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.15514225166025275
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.10734074840851682
+        },
+        {
+          "feature": "lang",
+          "importance": 0.04491510371116159
+        },
+        {
+          "feature": "edu",
+          "importance": 0.03196964471827199
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.03183665399882693
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.02653198743528315
+        },
+        {
+          "feature": "gender",
+          "importance": 0.02600781808010842
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.02573683056064868
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.025370391868264307
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.02482191563649181
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.017406612236137015
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.016897111809185215
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.016054911623020293
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.01012658981349312
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.007998979451522795
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.004106053675542404
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.0038574713695762523
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.002159001201686942
+        }
+      ]
+    },
+    {
+      "fold": 13,
+      "train_start": "2021-11-23",
+      "train_end": "2022-05-23",
+      "test_start": "2022-05-23",
+      "test_end": "2022-08-23",
+      "n_train": 84004,
+      "n_test": 54657,
+      "train_y_mean": 0.21488262463692206,
+      "test_y_mean": 0.1765922022796714,
+      "metrics": {
+        "auc_roc": 0.8486510466466107,
+        "auc_roc_ci_low": 0.844648025830888,
+        "auc_roc_ci_high": 0.8526459988646413,
+        "auc_pr": 0.556187833271154,
+        "brier": 0.13292161497958552,
+        "precision": 0.4653653724191389,
+        "recall": 0.6842105263157895,
+        "f1": 0.5539571362664094,
+        "lift_top10": 3.6276921213205844,
+        "ndcg_top10": 0.6545368911940316,
+        "ndcg_top20": 0.6024669807178569
+      },
+      "permutation_test": {
+        "observed_auc": 0.8486510466466107,
+        "null_mean": 0.49996117729102535,
+        "null_std": 0.003296871237553483,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.24253720556713107
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.15779503947570156
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.15572140431677226
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.12810898481878755
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.039293144074558986
+        },
+        {
+          "feature": "lang",
+          "importance": 0.0348252114769925
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.0345662748304681
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.03042092631981525
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.029461555910116143
+        },
+        {
+          "feature": "edu",
+          "importance": 0.027663452361138673
+        },
+        {
+          "feature": "gender",
+          "importance": 0.022736149552071937
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.01869742835936079
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.016735218096872794
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.016191778013007013
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.012850616324218375
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.01075396840792509
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.008053600317775371
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.005616325892995897
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.004948544634018415
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.003023171250272288
+        }
+      ]
+    },
+    {
+      "fold": 14,
+      "train_start": "2022-02-23",
+      "train_end": "2022-08-23",
+      "test_start": "2022-08-23",
+      "test_end": "2022-11-23",
+      "n_train": 74494,
+      "n_test": 59762,
+      "train_y_mean": 0.17382607995274788,
+      "test_y_mean": 0.1831431344332519,
+      "metrics": {
+        "auc_roc": 0.8442774566106158,
+        "auc_roc_ci_low": 0.8402739144854016,
+        "auc_roc_ci_high": 0.8480835323915792,
+        "auc_pr": 0.5622733864004783,
+        "brier": 0.15078402372125183,
+        "precision": 0.43591248665955173,
+        "recall": 0.7463682046596619,
+        "f1": 0.5503789792824659,
+        "lift_top10": 3.578009189185553,
+        "ndcg_top10": 0.6687231583193595,
+        "ndcg_top20": 0.5997774726109815
+      },
+      "permutation_test": {
+        "observed_auc": 0.8442774566106158,
+        "null_mean": 0.4999665804922539,
+        "null_std": 0.00306624145465041,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.26872359227888903
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.1944924698649073
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.17624875865038417
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.13098988639822196
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.03913821251747739
+        },
+        {
+          "feature": "lang",
+          "importance": 0.03386395749719477
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.029708833198557646
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.027505300547749176
+        },
+        {
+          "feature": "edu",
+          "importance": 0.015932716621227708
+        },
+        {
+          "feature": "gender",
+          "importance": 0.014008127477791616
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.01346570943369159
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.010929147534221615
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.00933564552975809
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.008674941349070178
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.007519887117422011
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.007132617056715465
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.005921775191143546
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.003969201115745527
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.0024392206198312104
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 15,
+      "train_start": "2022-05-23",
+      "train_end": "2022-11-23",
+      "test_start": "2022-11-23",
+      "test_end": "2023-02-23",
+      "n_train": 114419,
+      "n_test": 65600,
+      "train_y_mean": 0.18001380889537577,
+      "test_y_mean": 0.2120579268292683,
+      "metrics": {
+        "auc_roc": 0.834159744669017,
+        "auc_roc_ci_low": 0.8312247672898281,
+        "auc_roc_ci_high": 0.8379088958568675,
+        "auc_pr": 0.5862131007857759,
+        "brier": 0.16503834061370032,
+        "precision": 0.45835701482096797,
+        "recall": 0.7536481920782114,
+        "f1": 0.5700304480208787,
+        "lift_top10": 3.254259219322838,
+        "ndcg_top10": 0.701843554062394,
+        "ndcg_top20": 0.5970864779922369
+      },
+      "permutation_test": {
+        "observed_auc": 0.834159744669017,
+        "null_mean": 0.49992866452369017,
+        "null_std": 0.0027596782967771573,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.28031247498435274
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.21215895277479374
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.17263297719620183
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.12726018452886487
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.03436841831606751
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.023377136317040463
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.022831643546541686
+        },
+        {
+          "feature": "edu",
+          "importance": 0.02240654099218773
+        },
+        {
+          "feature": "lang",
+          "importance": 0.02082557008955174
+        },
+        {
+          "feature": "gender",
+          "importance": 0.014862909628288875
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.013650073932809422
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.011820530437604277
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.009141500462718897
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.00896996229841847
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.0073769959890641395
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.006251813406729435
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.005497956805571861
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.004821120677767259
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.001433237615425184
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 16,
+      "train_start": "2022-08-23",
+      "train_end": "2023-02-23",
+      "test_start": "2023-02-23",
+      "test_end": "2023-05-23",
+      "n_train": 125362,
+      "n_test": 4191,
+      "train_y_mean": 0.1982737990778705,
+      "test_y_mean": 0.2085421140539251,
+      "metrics": {
+        "auc_roc": 0.8196548672016909,
+        "auc_roc_ci_low": 0.8040011278116479,
+        "auc_roc_ci_high": 0.8369755463643007,
+        "auc_pr": 0.5920074791075267,
+        "brier": 0.15051709690185824,
+        "precision": 0.4969538729329852,
+        "recall": 0.6533180778032036,
+        "f1": 0.5645081562036579,
+        "lift_top10": 3.398980355319137,
+        "ndcg_top10": 0.7392475604662763,
+        "ndcg_top20": 0.602554848719282
+      },
+      "permutation_test": {
+        "observed_auc": 0.8196548672016909,
+        "null_mean": 0.5001356362997912,
+        "null_std": 0.010759904063990869,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.2798614526779592
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.20327351210700284
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.15929790478613867
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.14638181356132574
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.03963694399969906
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.02297180060001163
+        },
+        {
+          "feature": "edu",
+          "importance": 0.019408357165498713
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.018449129866353668
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.01684296218324696
+        },
+        {
+          "feature": "lang",
+          "importance": 0.015355272342871209
+        },
+        {
+          "feature": "gender",
+          "importance": 0.01385497215882022
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.013065404736037695
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.012332628087608575
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.01197862034005018
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.008586855084157793
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.00632551631568302
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.005469232471448893
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.00370554201791982
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0022100571826437192
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.000992022315522449
+        }
+      ]
+    },
+    {
+      "fold": 17,
+      "train_start": "2022-11-23",
+      "train_end": "2023-05-23",
+      "test_start": "2023-05-23",
+      "test_end": "2023-08-23",
+      "n_train": 69791,
+      "n_test": 66675,
+      "train_y_mean": 0.21184679973062429,
+      "test_y_mean": 0.24091488563929508,
+      "metrics": {
+        "auc_roc": 0.8278205911975096,
+        "auc_roc_ci_low": 0.8247173909258031,
+        "auc_roc_ci_high": 0.8313017373397631,
+        "auc_pr": 0.6165254958059089,
+        "brier": 0.16799014013274546,
+        "precision": 0.49652835870838213,
+        "recall": 0.7390275789080496,
+        "f1": 0.5939806359610718,
+        "lift_top10": 3.037642972486251,
+        "ndcg_top10": 0.7434869582860084,
+        "ndcg_top20": 0.6415866956964582
+      },
+      "permutation_test": {
+        "observed_auc": 0.8278205911975096,
+        "null_mean": 0.49995046310861585,
+        "null_std": 0.0025195761171609363,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.2632994662037346
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.17341938328251866
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.1722005634031418
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.16105599692916298
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.04093191951868609
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.030456099590580283
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.028718329291175244
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.024057302072569762
+        },
+        {
+          "feature": "edu",
+          "importance": 0.01647198311712046
+        },
+        {
+          "feature": "gender",
+          "importance": 0.013778178203901375
+        },
+        {
+          "feature": "lang",
+          "importance": 0.012967836714156335
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.01196766718744739
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.011292183409870619
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.010166648618291294
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.009156129701930457
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.005741873711207876
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.00449623535206448
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.0037276600526515284
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0036554924723856486
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.002439051167402916
+        }
+      ]
+    },
+    {
+      "fold": 18,
+      "train_start": "2023-02-23",
+      "train_end": "2023-08-23",
+      "test_start": "2023-08-23",
+      "test_end": "2023-11-23",
+      "n_train": 70866,
+      "n_test": 132921,
+      "train_y_mean": 0.23900036688962267,
+      "test_y_mean": 0.23368015588206528,
+      "metrics": {
+        "auc_roc": 0.8174750765790741,
+        "auc_roc_ci_low": 0.8149474552157622,
+        "auc_roc_ci_high": 0.8200996466231334,
+        "auc_pr": 0.5855759580954646,
+        "brier": 0.1814435552011765,
+        "precision": 0.45410655566326436,
+        "recall": 0.7691639032870803,
+        "f1": 0.5710631991586194,
+        "lift_top10": 2.9664432310265814,
+        "ndcg_top10": 0.7041534260723659,
+        "ndcg_top20": 0.6088243463708249
+      },
+      "permutation_test": {
+        "observed_auc": 0.8174750765790741,
+        "null_mean": 0.5001217546519702,
+        "null_std": 0.0018959405837051609,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.2813919331484841
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.22903283479964479
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.143490585959996
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.14347320214583176
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.04286091853886612
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.028799717518642177
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.026509378940750013
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.017027841802847887
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.015846383476532486
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.013555403959964308
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.013533524691199507
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.009543653899093318
+        },
+        {
+          "feature": "edu",
+          "importance": 0.007062982982128391
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.006631668513637382
+        },
+        {
+          "feature": "gender",
+          "importance": 0.0063152557472210035
+        },
+        {
+          "feature": "lang",
+          "importance": 0.0057722794635771445
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.004997073159378215
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.0032633830473956607
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.0008919782048097393
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 19,
+      "train_start": "2023-05-23",
+      "train_end": "2023-11-23",
+      "test_start": "2023-11-23",
+      "test_end": "2024-02-23",
+      "n_train": 199596,
+      "n_test": 43480,
+      "train_y_mean": 0.23609691576985511,
+      "test_y_mean": 0.16000459981600737,
+      "metrics": {
+        "auc_roc": 0.848285920445097,
+        "auc_roc_ci_low": 0.84338807414462,
+        "auc_roc_ci_high": 0.8531350880103786,
+        "auc_pr": 0.54458947281003,
+        "brier": 0.13870729456668704,
+        "precision": 0.42884103971862403,
+        "recall": 0.7185568492166163,
+        "f1": 0.5371225958955624,
+        "lift_top10": 3.925542618944947,
+        "ndcg_top10": 0.6435621954187416,
+        "ndcg_top20": 0.6270072055608178
+      },
+      "permutation_test": {
+        "observed_auc": 0.848285920445097,
+        "null_mean": 0.4998221339048745,
+        "null_std": 0.0037621820185056846,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.29543179044025
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.2213067195652968
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.13631105723556042
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.11657799951689957
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.045685044776043064
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.025138266773718984
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.021471347676414718
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.021011095850391383
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.0168383418718066
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.016363219257062543
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.016257336945250906
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.016204724130033175
+        },
+        {
+          "feature": "edu",
+          "importance": 0.011625946490142416
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.010887573065554584
+        },
+        {
+          "feature": "gender",
+          "importance": 0.008180094197937216
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.007919018727564724
+        },
+        {
+          "feature": "lang",
+          "importance": 0.007198146244022182
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.005260541911160294
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.0003317353248904384
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 20,
+      "train_start": "2023-08-23",
+      "train_end": "2024-02-23",
+      "test_start": "2024-02-23",
+      "test_end": "2024-05-23",
+      "n_train": 176401,
+      "n_test": 56699,
+      "train_y_mean": 0.21552032017959083,
+      "test_y_mean": 0.20626466075239422,
+      "metrics": {
+        "auc_roc": 0.8476413620960166,
+        "auc_roc_ci_low": 0.844197494776856,
+        "auc_roc_ci_high": 0.8517055633559172,
+        "auc_pr": 0.6046211198864087,
+        "brier": 0.14111264282517147,
+        "precision": 0.5080177200973357,
+        "recall": 0.696194955109021,
+        "f1": 0.587403506240531,
+        "lift_top10": 3.3977176110845186,
+        "ndcg_top10": 0.7145626093204903,
+        "ndcg_top20": 0.6072172939633638
+      },
+      "permutation_test": {
+        "observed_auc": 0.8476413620960166,
+        "null_mean": 0.5000894978600353,
+        "null_std": 0.0029747040734322055,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.2887848584266226
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.20541145323755586
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.1267288180758518
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.10532513302122246
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.060410765817991506
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.026440834221172736
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.024111641886296935
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.022125118468469065
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.020201171311717493
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.020035467115892533
+        },
+        {
+          "feature": "edu",
+          "importance": 0.016333670741978095
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.014980295420797022
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.014693192144487409
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.01260276977052184
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.012300608857708051
+        },
+        {
+          "feature": "lang",
+          "importance": 0.010326138542694608
+        },
+        {
+          "feature": "gender",
+          "importance": 0.00997049417800355
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.004893365467895238
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0025133747701796727
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.001810828522941602
+        }
+      ]
+    },
+    {
+      "fold": 21,
+      "train_start": "2023-11-23",
+      "train_end": "2024-05-23",
+      "test_start": "2024-05-23",
+      "test_end": "2024-08-23",
+      "n_train": 100179,
+      "n_test": 92051,
+      "train_y_mean": 0.18618672576088802,
+      "test_y_mean": 0.179932863304038,
+      "metrics": {
+        "auc_roc": 0.8603217153232318,
+        "auc_roc_ci_low": 0.8578996208841352,
+        "auc_roc_ci_high": 0.8629982319120153,
+        "auc_pr": 0.5912212945813602,
+        "brier": 0.1503173699119971,
+        "precision": 0.4386483273900492,
+        "recall": 0.7798104208174848,
+        "f1": 0.5614675708572422,
+        "lift_top10": 3.7264185537137133,
+        "ndcg_top10": 0.6855959377383739,
+        "ndcg_top20": 0.6211932701748651
+      },
+      "permutation_test": {
+        "observed_auc": 0.8603217153232318,
+        "null_mean": 0.49996812938639207,
+        "null_std": 0.0024671964762507494,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.2969924059129556
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.19985082359811615
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.1346030980821327
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.11540108050514297
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.03755293937540576
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.03431395020970055
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.02789480179652975
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.02486966763327218
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.02323989344416899
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.023132419421774245
+        },
+        {
+          "feature": "edu",
+          "importance": 0.017597317153125954
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.012598837909470582
+        },
+        {
+          "feature": "gender",
+          "importance": 0.010619469262379812
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.008189725550963338
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.007757738424388277
+        },
+        {
+          "feature": "lang",
+          "importance": 0.006948874617959835
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.0062728551368473155
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.0059459816366911385
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.005174612774568383
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0010435075544066327
+        }
+      ]
+    },
+    {
+      "fold": 22,
+      "train_start": "2024-02-23",
+      "train_end": "2024-08-23",
+      "test_start": "2024-08-23",
+      "test_end": "2024-11-23",
+      "n_train": 148750,
+      "n_test": 133798,
+      "train_y_mean": 0.18996974789915966,
+      "test_y_mean": 0.18052586735227732,
+      "metrics": {
+        "auc_roc": 0.8609499352510916,
+        "auc_roc_ci_low": 0.8587741294468646,
+        "auc_roc_ci_high": 0.8634885571892291,
+        "auc_pr": 0.5869589227827576,
+        "brier": 0.15175588236122559,
+        "precision": 0.43709751609935604,
+        "recall": 0.7868261985592448,
+        "f1": 0.5619954460774167,
+        "lift_top10": 3.720103196110331,
+        "ndcg_top10": 0.6824874689793862,
+        "ndcg_top20": 0.6192552702202989
+      },
+      "permutation_test": {
+        "observed_auc": 0.8609499352510916,
+        "null_mean": 0.5001044679365738,
+        "null_std": 0.0020409188727342612,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.31447601567227584
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.1985197843097723
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.13958841711853667
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.11799260601529135
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.03904387209586615
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.02677284623686456
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.026747734854021744
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.022776733715089478
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.020049006584595633
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.01998103315457494
+        },
+        {
+          "feature": "edu",
+          "importance": 0.018976198935080832
+        },
+        {
+          "feature": "gender",
+          "importance": 0.014452953829761242
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.009919444502851989
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.008074084062146129
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.005955384081062436
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.005362455358761236
+        },
+        {
+          "feature": "lang",
+          "importance": 0.005283488866106442
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.0037151954459534583
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.002312745161387447
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 23,
+      "train_start": "2024-05-23",
+      "train_end": "2024-11-23",
+      "test_start": "2024-11-23",
+      "test_end": "2025-02-23",
+      "n_train": 225849,
+      "n_test": 43188,
+      "train_y_mean": 0.18028417216813003,
+      "test_y_mean": 0.14603593590812264,
+      "metrics": {
+        "auc_roc": 0.8809707343972133,
+        "auc_roc_ci_low": 0.8773214285028242,
+        "auc_roc_ci_high": 0.8847045503990353,
+        "auc_pr": 0.5507985532297512,
+        "brier": 0.13444719380305314,
+        "precision": 0.4013194947300668,
+        "recall": 0.7908672903123514,
+        "f1": 0.5324508966695133,
+        "lift_top10": 4.288094137739866,
+        "ndcg_top10": 0.6373835628953861,
+        "ndcg_top20": 0.6654158717016834
+      },
+      "permutation_test": {
+        "observed_auc": 0.8809707343972133,
+        "null_mean": 0.500084040874574,
+        "null_std": 0.004002282318248766,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.325431107329197
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.20023430657300534
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.13866801278216515
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.1193181301791596
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.041170208430118836
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.03380578072309631
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.02210742797946335
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.01924362185735245
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.016468111800163533
+        },
+        {
+          "feature": "edu",
+          "importance": 0.016384935342523804
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.016278522201572904
+        },
+        {
+          "feature": "gender",
+          "importance": 0.012817155915893276
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.010104318495049482
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.00801773361488209
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.005403810477113962
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.005111877096573939
+        },
+        {
+          "feature": "lang",
+          "importance": 0.0043873720888602825
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.0036589252443606723
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.001388641869448007
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 24,
+      "train_start": "2024-08-23",
+      "train_end": "2025-02-23",
+      "test_start": "2025-02-23",
+      "test_end": "2025-05-23",
+      "n_train": 176986,
+      "n_test": 83855,
+      "train_y_mean": 0.17210965839105918,
+      "test_y_mean": 0.15268022181146026,
+      "metrics": {
+        "auc_roc": 0.8499358431758298,
+        "auc_roc_ci_low": 0.8466543249936582,
+        "auc_roc_ci_high": 0.854007163203341,
+        "auc_pr": 0.5076363881859668,
+        "brier": 0.1563392130491313,
+        "precision": 0.3719844943735652,
+        "recall": 0.7720065609622745,
+        "f1": 0.5020571951033677,
+        "lift_top10": 3.7766838338379527,
+        "ndcg_top10": 0.5911242336958403,
+        "ndcg_top20": 0.6124993809852957
+      },
+      "permutation_test": {
+        "observed_auc": 0.8499358431758298,
+        "null_mean": 0.5001068039517897,
+        "null_std": 0.0027977626190932602,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.2972827889964136
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.21497687697790732
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.13821440481383587
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.12542140242092498
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.03983449049023801
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.030641973080391398
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.02525341843719605
+        },
+        {
+          "feature": "edu",
+          "importance": 0.024767862202465782
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.018483573884329814
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.017541179352165523
+        },
+        {
+          "feature": "gender",
+          "importance": 0.01565269992397118
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.013423985663585426
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.007174043348137004
+        },
+        {
+          "feature": "lang",
+          "importance": 0.00689980763916686
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.0068605349065861895
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.0061696244830666365
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.006021286214495599
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.003001707403294258
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.0017870694875977379
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0005912702742307382
+        }
+      ]
+    },
+    {
+      "fold": 25,
+      "train_start": "2024-11-23",
+      "train_end": "2025-05-23",
+      "test_start": "2025-05-23",
+      "test_end": "2025-08-23",
+      "n_train": 127043,
+      "n_test": 105251,
+      "train_y_mean": 0.1504215108270428,
+      "test_y_mean": 0.13852599975297147,
+      "metrics": {
+        "auc_roc": 0.869534805276418,
+        "auc_roc_ci_low": 0.8663567094380755,
+        "auc_roc_ci_high": 0.872424518407452,
+        "auc_pr": 0.528461026529812,
+        "brier": 0.14916976872546728,
+        "precision": 0.36756213909113733,
+        "recall": 0.8032921810699588,
+        "f1": 0.5043493239169753,
+        "lift_top10": 4.179737928832325,
+        "ndcg_top10": 0.5953067883526009,
+        "ndcg_top20": 0.6582769404573602
+      },
+      "permutation_test": {
+        "observed_auc": 0.869534805276418,
+        "null_mean": 0.4999078660236812,
+        "null_std": 0.002591278245371265,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.289067012706203
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.21981125384554967
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.13936269316274266
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.11801079176944419
+        },
+        {
+          "feature": "edu",
+          "importance": 0.04170880342730559
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.03303455472915016
+        },
+        {
+          "feature": "gender",
+          "importance": 0.03251548809430358
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.02074831437248463
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.020385302111506246
+        },
+        {
+          "feature": "lang",
+          "importance": 0.017886606833418868
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.01504643749825268
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.014900494350881343
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.007972833646214402
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.00680661303768665
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.006584163025212323
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.00433525206624324
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.003979223761245445
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.0039023792512485654
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.003607222355452076
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0003345599554545201
+        }
+      ]
+    },
+    {
+      "fold": 26,
+      "train_start": "2025-02-23",
+      "train_end": "2025-08-23",
+      "test_start": "2025-08-23",
+      "test_end": "2025-11-23",
+      "n_train": 189106,
+      "n_test": 85161,
+      "train_y_mean": 0.14480238596342793,
+      "test_y_mean": 0.1789551555289393,
+      "metrics": {
+        "auc_roc": 0.8578639927190419,
+        "auc_roc_ci_low": 0.8549009888611061,
+        "auc_roc_ci_high": 0.8609086761752951,
+        "auc_pr": 0.5760904651128306,
+        "brier": 0.14793722157784991,
+        "precision": 0.4379690125070002,
+        "recall": 0.769750656167979,
+        "f1": 0.558286734086853,
+        "lift_top10": 3.711329669394895,
+        "ndcg_top10": 0.676377806898938,
+        "ndcg_top20": 0.6183390275477303
+      },
+      "permutation_test": {
+        "observed_auc": 0.8578639927190419,
+        "null_mean": 0.50002936280056,
+        "null_std": 0.0025807868902569925,
+        "p_value": 0.0,
+        "significant_at_05": true
+      },
+      "top_features": [
+        {
+          "feature": "pit_response_rate",
+          "importance": 0.30716866782781327
+        },
+        {
+          "feature": "pit_days_since_last",
+          "importance": 0.2273313031303843
+        },
+        {
+          "feature": "pit_prior_completions",
+          "importance": 0.1413662717831508
+        },
+        {
+          "feature": "pre_window_completions",
+          "importance": 0.12488900235010329
+        },
+        {
+          "feature": "gebjahr",
+          "importance": 0.03626268988304394
+        },
+        {
+          "feature": "pit_panel_age_days",
+          "importance": 0.023650305198632274
+        },
+        {
+          "feature": "pit_avg_delay_hours",
+          "importance": 0.022509267754531322
+        },
+        {
+          "feature": "edu",
+          "importance": 0.021579757077069245
+        },
+        {
+          "feature": "gender",
+          "importance": 0.016104862717485575
+        },
+        {
+          "feature": "pre_window_invitations",
+          "importance": 0.015566432600910948
+        },
+        {
+          "feature": "pit_prior_invitations",
+          "importance": 0.015481706573332567
+        },
+        {
+          "feature": "pit_participations_90d",
+          "importance": 0.010093293809442828
+        },
+        {
+          "feature": "cat1_enc",
+          "importance": 0.008417920745592798
+        },
+        {
+          "feature": "lang",
+          "importance": 0.007323794395036233
+        },
+        {
+          "feature": "pit_completion_rate",
+          "importance": 0.007156856479076507
+        },
+        {
+          "feature": "launchdate_month",
+          "importance": 0.0050895613944924424
+        },
+        {
+          "feature": "cat2_enc",
+          "importance": 0.004159706566085732
+        },
+        {
+          "feature": "launchdate_weekday",
+          "importance": 0.0033378810413613514
+        },
+        {
+          "feature": "cat3_enc",
+          "importance": 0.0025107186724544254
+        },
+        {
+          "feature": "launchdate_year",
+          "importance": 0.0
+        }
+      ]
+    }
+  ]
+}

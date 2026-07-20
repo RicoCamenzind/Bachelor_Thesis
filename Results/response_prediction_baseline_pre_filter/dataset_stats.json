@@ -1,0 +1,13 @@
+{
+  "n_rows": 1810116,
+  "n_users": 139103,
+  "n_surveys": 192,
+  "date_range": [
+    "2018-08-23",
+    "2026-01-14"
+  ],
+  "response_rate": 0.21078207142525673,
+  "feature_cols": [
+    "pit_performance_score"
+  ]
+}

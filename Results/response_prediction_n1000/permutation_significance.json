@@ -1,0 +1,9 @@
+{
+  "n_folds": 25,
+  "mean_p_value": 0.0,
+  "median_p_value": 0.0,
+  "n_significant_folds": 25,
+  "fisher_chi2": 1151.2925464970228,
+  "fisher_p_value": 2.947758868612469e-208,
+  "significant_at_05": true
+}
